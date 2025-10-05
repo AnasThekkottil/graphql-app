@@ -1,0 +1,27 @@
+:root{
+  --bg:#f4f7fb; --card:#ffffff; --accent:#6c5ce7; --muted:#888;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); margin:0; color:#222}
+.nav{background:linear-gradient(90deg,#6c5ce7 0%, #00b894 100%); color:white; padding:18px 24px; display:flex; align-items:center; justify-content:space-between}
+.brand{font-weight:700; font-size:1.25rem}
+.subtitle{opacity:0.9; font-size:0.9rem}
+.container{display:flex; gap:20px; padding:24px; max-width:1100px; margin:20px auto}
+.left{flex:2}
+.right{flex:1; min-width:240px}
+.card{background:var(--card); padding:16px; border-radius:10px; box-shadow:0 6px 20px rgba(30,41,59,0.06); margin-bottom:16px}
+.card h3{margin:0 0 12px}
+input, textarea, select, button{font-family:inherit}
+input, textarea, select{width:100%; padding:10px; border-radius:8px; border:1px solid #e6e9f2; margin-bottom:8px; outline:none}
+textarea{min-height:90px; resize:vertical}
+.row{display:flex; gap:8px; align-items:center}
+button{background:var(--accent); color:white; padding:10px 14px; border:0; border-radius:8px; cursor:pointer}
+button[disabled]{opacity:0.6; cursor:not-allowed}
+.posts .post{border-bottom:1px dashed #eef1fb; padding:12px 0}
+.post h4{margin:0 0 6px}
+.meta{color:var(--muted); font-size:0.9rem; margin-bottom:8px}
+.posts-header{display:flex; justify-content:space-between; align-items:center}
+.posts-header input{width:180px}
+.pagination{display:flex; gap:10px; align-items:center; justify-content:center; margin-top:12px}
+.muted{color:var(--muted); font-size:0.9rem}
+.error{color:#ff4d67; margin-top:8px}
